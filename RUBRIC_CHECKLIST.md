@@ -1,0 +1,21 @@
+# Final Rubric Cross-Check
+
+- [x] Dataset contains at least 500 records.
+- [x] Dataset contains more than 8–10 attributes.
+- [x] Dataset is described and justified.
+- [x] Dataset is loaded with Pandas.
+- [x] Structure, data types, and descriptive statistics are inspected.
+- [x] Missing values are checked and the decision is explained.
+- [x] Duplicate records are checked and handled.
+- [x] Inconsistent labels and invalid values are checked.
+- [x] Noisy data and potential outliers are identified.
+- [x] Data distributions are visualized.
+- [x] Outliers are visualized and discussed.
+- [x] Feature relationships are visualized.
+- [x] EDA insights are written below the analyses.
+- [x] Future modeling decisions are explained.
+- [x] Notebook code includes comments.
+- [x] Visualizations include titles and axis labels.
+- [x] README includes dataset summary, steps, insights, challenges, and solutions.
+- [x] Notebook executes from beginning to end without an error.
+- [x] Cleaned dataset is exported for future deliverables.
